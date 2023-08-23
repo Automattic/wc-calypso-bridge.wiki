@@ -49,7 +49,7 @@ Example: https://github.com/Automattic/wc-calypso-bridge/commit/06d5a8a1f269eb37
 2. Define a lazy load for HelloWorld component.     
 ```
 const HelloWorld = lazy( () =>
-	import( /* webpackChunkName: "helloworld" */ './helloworld.tsx' )
+	import( /* webpackChunkName: "hello-world" */ './hello-world' )
 );
 ```
 3. Add `woocommerce_admin_pages_list` hook callback. Append the following code snippet to register a React page.
