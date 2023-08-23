@@ -2,7 +2,7 @@
 
 To add a new WC React page, you need to create a new admin menu, develop a new React component, and then register the component to a specific path
 
-### Adding a new admin menu
+### 1. Adding a new admin menu
 
 Create a new PHP file and add a new admin menu 
 
@@ -24,7 +24,7 @@ wc_admin_register_page(
 );
 ```
 
-### Creating a new React component
+### 2. Creating a new React component
 
 Create a new React component in `src/` directory 
 
@@ -41,7 +41,7 @@ const HelloWorld = () => {
 export default HelloWorld;
 ```
 
-### Register the component to WC
+### 3. Register the component to WC
 
 Example: https://github.com/Automattic/wc-calypso-bridge/commit/06d5a8a1f269eb37075c03c98320e8b36c439aa2
 
