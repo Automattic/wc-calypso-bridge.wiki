@@ -1,6 +1,10 @@
-## WIP - Add a new WC page
+## Adding a new WC React page
 
-#### Register a menu/submenu in PHP. We'll name it `Hello World`
+Adding a new WC React page involves adding a new admin menu, creating a new React component, and registering the component to a path.
+
+#### Adding a new admin menu
+
+Create a new PHP file and add a new admin menu (Example: https://github.com/Automattic/wc-calypso-bridge/commit/8fe7016ac0a484831d40c4ebf51d2aded064e40c)
 
 ```
 wc_admin_register_page(
@@ -18,7 +22,9 @@ wc_admin_register_page(
 );
 ```
 
-#### Create `hello-world.tsx` in [src](https://github.com/Automattic/wc-calypso-bridge/tree/master/src) directory.
+#### Creating a new React component
+
+Create a new React component in `src/` directory (Example: https://github.com/Automattic/wc-calypso-bridge/commit/8fe7016ac0a484831d40c4ebf51d2aded064e40c)
 
 ```
 const HelloWorld = () => {
@@ -31,7 +37,9 @@ const HelloWorld = () => {
 export default HelloWorld;
 ```
 
-#### Register a new JS page for WC Core
+#### Register the component to WC
+
+Example: https://github.com/Automattic/wc-calypso-bridge/commit/06d5a8a1f269eb37075c03c98320e8b36c439aa2
 
 1. Open [src/index.js](https://github.com/Automattic/wc-calypso-bridge/blob/master/src/index.js) 
 2. Define a lazy load for HelloWorld component.     
@@ -40,7 +48,7 @@ const HelloWorld = lazy( () =>
 	import( /* webpackChunkName: "helloworld" */ './helloworld.tsx' )
 );
 ```
-3. `woocommerce_admin_pages_list` hook callback. Append the following code snippet to register a React page.
+3. Add `woocommerce_admin_pages_list` hook callback. Append the following code snippet to register a React page.
 
 ```
 pages.push( {
