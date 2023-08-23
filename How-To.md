@@ -1,6 +1,6 @@
 ## Adding a new WC React page
 
-Adding a new WC React page involves adding a new admin menu, creating a new React component, and registering the component to a path.
+To add a new WC React page, you need to create a new admin menu, develop a new React component, and then register the component to a specific path
 
 ### Adding a new admin menu
 
